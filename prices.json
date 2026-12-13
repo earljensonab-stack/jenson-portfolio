@@ -1,25 +1,11 @@
 {
-  "updated": 1797056774,
+  "updated": 1797139985,
   "prices": {
     "LRCX": {
       "price": 182.15,
       "prev": 177.87,
       "change": 4.28,
       "pct": 2.4063,
-      "marketState": "CLOSED"
-    },
-    "STRL": {
-      "price": 286.42,
-      "prev": 274.62,
-      "change": 11.8,
-      "pct": 4.2968,
-      "marketState": "CLOSED"
-    },
-    "MU": {
-      "price": 756.75,
-      "prev": 709.77,
-      "change": 46.98,
-      "pct": 6.619,
       "marketState": "CLOSED"
     },
     "DELL": {
@@ -29,18 +15,11 @@
       "pct": -8.8457,
       "marketState": "CLOSED"
     },
-    "COHR": {
-      "price": 255.83,
-      "prev": 239.19,
-      "change": 16.64,
-      "pct": 6.9568,
-      "marketState": "CLOSED"
-    },
-    "CLS.TO": {
-      "price": 291.0,
-      "prev": 285.98,
-      "change": 5.02,
-      "pct": 1.7554,
+    "STRL": {
+      "price": 286.42,
+      "prev": 274.62,
+      "change": 11.8,
+      "pct": 4.2968,
       "marketState": "CLOSED"
     },
     "VRT": {
@@ -50,6 +29,27 @@
       "pct": 1.0736,
       "marketState": "CLOSED"
     },
+    "MU": {
+      "price": 756.75,
+      "prev": 709.77,
+      "change": 46.98,
+      "pct": 6.619,
+      "marketState": "CLOSED"
+    },
+    "CLS.TO": {
+      "price": 291.0,
+      "prev": 285.98,
+      "change": 5.02,
+      "pct": 1.7554,
+      "marketState": "CLOSED"
+    },
+    "COHR": {
+      "price": 255.83,
+      "prev": 239.19,
+      "change": 16.64,
+      "pct": 6.9568,
+      "marketState": "CLOSED"
+    },
     "DRAM": {
       "price": 40.35,
       "prev": 39.62,
@@ -57,16 +57,16 @@
       "pct": 1.8425,
       "marketState": "CLOSED"
     },
-    "PEI.V": {
-      "price": 0.01,
-      "prev": 0.01,
+    "PLAN.V": {
+      "price": 0.34,
+      "prev": 0.34,
       "change": 0.0,
       "pct": 0.0,
       "marketState": "CLOSED"
     },
-    "PLAN.V": {
-      "price": 0.34,
-      "prev": 0.34,
+    "PEI.V": {
+      "price": 0.01,
+      "prev": 0.01,
       "change": 0.0,
       "pct": 0.0,
       "marketState": "CLOSED"
