@@ -1,81 +1,88 @@
 {
-  "updated": 1797531366,
+  "updated": 1797545764,
   "prices": {
-    "COHR": {
-      "price": 283.59,
-      "prev": 258.98,
-      "change": 24.61,
-      "pct": 9.5027,
-      "marketState": "CLOSED"
-    },
     "MU": {
-      "price": 837.115,
+      "price": 859.81,
       "prev": 801.79,
-      "change": 35.325,
-      "pct": 4.4058,
-      "marketState": "CLOSED"
-    },
-    "CLS.TO": {
-      "price": 343.55,
-      "prev": 332.94,
-      "change": 10.61,
-      "pct": 3.1868,
-      "marketState": "CLOSED"
-    },
-    "LRCX": {
-      "price": 198.705,
-      "prev": 184.87,
-      "change": 13.835,
-      "pct": 7.4836,
-      "marketState": "CLOSED"
-    },
-    "DELL": {
-      "price": 348.77,
-      "prev": 322.7,
-      "change": 26.07,
-      "pct": 8.0787,
-      "marketState": "CLOSED"
-    },
-    "DRAM": {
-      "price": 43.675,
-      "prev": 41.4,
-      "change": 2.275,
-      "pct": 5.4952,
-      "marketState": "CLOSED"
-    },
-    "VRT": {
-      "price": 191.115,
-      "prev": 181.13,
-      "change": 9.985,
-      "pct": 5.5126,
+      "change": 58.02,
+      "pct": 7.2363,
       "marketState": "CLOSED"
     },
     "STRL": {
-      "price": 317.205,
+      "price": 318.27,
       "prev": 299.15,
-      "change": 18.055,
-      "pct": 6.0354,
+      "change": 19.12,
+      "pct": 6.3914,
+      "marketState": "CLOSED"
+    },
+    "DRAM": {
+      "price": 44.4,
+      "prev": 41.4,
+      "change": 3.0,
+      "pct": 7.2464,
+      "marketState": "CLOSED"
+    },
+    "VRT": {
+      "price": 190.33,
+      "prev": 181.13,
+      "change": 9.2,
+      "pct": 5.0792,
+      "marketState": "CLOSED"
+    },
+    "COHR": {
+      "price": 287.37,
+      "prev": 258.98,
+      "change": 28.39,
+      "pct": 10.9622,
+      "marketState": "CLOSED"
+    },
+    "LRCX": {
+      "price": 199.65,
+      "prev": 184.87,
+      "change": 14.78,
+      "pct": 7.9948,
+      "marketState": "CLOSED"
+    },
+    "CLS.TO": {
+      "price": 345.69,
+      "prev": 332.94,
+      "change": 12.75,
+      "pct": 3.8295,
+      "marketState": "CLOSED"
+    },
+    "DELL": {
+      "price": 349.76,
+      "prev": 322.7,
+      "change": 27.06,
+      "pct": 8.3855,
       "marketState": "CLOSED"
     },
     "NFLY": {
-      "price": 5.52,
+      "price": 5.49,
       "prev": 5.4582,
-      "change": 0.0618,
-      "pct": 1.1322,
-      "marketState": "CLOSED"
-    },
-    "FBY": {
-      "price": 8.5416,
-      "prev": 8.2973,
-      "change": 0.2443,
-      "pct": 2.9443,
+      "change": 0.0318,
+      "pct": 0.5826,
       "marketState": "CLOSED"
     },
     "V": {
-      "price": 422.59,
+      "price": 423.64,
       "prev": 418.96,
-      "change": 3.63,
-      "pct": 0.8664,
+      "change": 4.68,
+      "pct": 1.1171,
+      "marketState": "CLOSED"
+    },
+    "PLAN.V": {
+      "price": 0.34,
+      "prev": 0.3,
+      "change": 0.04,
+      "pct": 13.3333,
+      "marketState": "CLOSED"
+    },
+    "FBY": {
+      "price": 8.5,
+      "prev": 8.2973,
+      "change": 0.2027,
+      "pct": 2.443,
       "marketState": "CLOSED"
     },
     "PEI.V": {
@@ -86,24 +93,17 @@
       "marketState": "CLOSED"
     },
     "NVDY": {
-      "price": 7.271,
+      "price": 7.29,
       "prev": 6.6902,
-      "change": 0.5808,
-      "pct": 8.6814,
+      "change": 0.5998,
+      "pct": 8.9654,
       "marketState": "CLOSED"
     },
     "USDCAD=X": {
-      "price": 1.4452,
+      "price": 1.4435,
       "prev": 1.4479,
-      "change": -0.0027,
-      "pct": -0.1865,
-      "marketState": "CLOSED"
-    },
-    "PLAN.V": {
-      "price": 0.31,
-      "prev": 0.3,
-      "change": 0.01,
-      "pct": 3.3333,
+      "change": -0.0044,
+      "pct": -0.3039,
       "marketState": "CLOSED"
     }
   }
