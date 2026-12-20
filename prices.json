@@ -1,11 +1,11 @@
 {
-  "updated": 1797703873,
+  "updated": 1797790369,
   "prices": {
-    "LRCX": {
-      "price": 197.18,
-      "prev": 199.65,
-      "change": -2.47,
-      "pct": -1.2372,
+    "DELL": {
+      "price": 354.25,
+      "prev": 349.76,
+      "change": 4.49,
+      "pct": 1.2837,
       "marketState": "CLOSED"
     },
     "VRT": {
@@ -29,11 +29,11 @@
       "pct": -6.2153,
       "marketState": "CLOSED"
     },
-    "STRL": {
-      "price": 316.86,
-      "prev": 318.27,
-      "change": -1.41,
-      "pct": -0.443,
+    "LRCX": {
+      "price": 197.18,
+      "prev": 199.65,
+      "change": -2.47,
+      "pct": -1.2372,
       "marketState": "CLOSED"
     },
     "COHR": {
@@ -43,11 +43,11 @@
       "pct": 2.0775,
       "marketState": "CLOSED"
     },
-    "DELL": {
-      "price": 354.25,
-      "prev": 349.76,
-      "change": 4.49,
-      "pct": 1.2837,
+    "STRL": {
+      "price": 316.86,
+      "prev": 318.27,
+      "change": -1.41,
+      "pct": -0.443,
       "marketState": "CLOSED"
     },
     "DRAM": {
@@ -71,20 +71,6 @@
       "pct": -2.9412,
       "marketState": "CLOSED"
     },
-    "NVDY": {
-      "price": 7.4,
-      "prev": 7.29,
-      "change": 0.11,
-      "pct": 1.5089,
-      "marketState": "CLOSED"
-    },
-    "PEI.V": {
-      "price": 0.01,
-      "prev": 0.01,
-      "change": 0.0,
-      "pct": 0.0,
-      "marketState": "CLOSED"
-    },
     "NFLY": {
       "price": 5.619,
       "prev": 5.49,
@@ -99,11 +85,25 @@
       "pct": 1.0787,
       "marketState": "CLOSED"
     },
+    "PEI.V": {
+      "price": 0.01,
+      "prev": 0.01,
+      "change": 0.0,
+      "pct": 0.0,
+      "marketState": "CLOSED"
+    },
+    "NVDY": {
+      "price": 7.4,
+      "prev": 7.29,
+      "change": 0.11,
+      "pct": 1.5089,
+      "marketState": "CLOSED"
+    },
     "USDCAD=X": {
-      "price": 1.4423,
+      "price": 1.4419,
       "prev": 1.4436,
-      "change": -0.0013,
-      "pct": -0.0901,
+      "change": -0.0017,
+      "pct": -0.1178,
       "marketState": "CLOSED"
     }
   }
